@@ -10,6 +10,31 @@ With Python 3.10+, Verilator, Icarus Verilog (including vvp), and Yosys on PATH,
 
 Without a task argument, the same command checks all eight public tasks: FIFO, UART TX, SPI master, round-robin arbiter, pipelined MAC, CORDIC, CRC-32, and an AXI4-Lite register block. Each task includes a specification, a reference design, and a self-checking testbench. The CLI lints, simulates and synthesizes each reference.
 
+## Why simulation matters
+
+```text
+Specification + RTL + self-checking testbench
+                     |
+                     v
+          Lint -> Simulation -> Synthesis
+```
+
+Actual Quick Start output for the reference FIFO (Verilator 5.052, Icarus Verilog 13.0, Yosys 0.70+post):
+
+```text
+[PASS] 01_sync_fifo             lint_dut:OK lint_tb:OK simulate:OK synth:OK 505c/298ff
+
+1/1 tasks OK
+```
+
+In a separate negative control, inverting the FIFO's `empty` output passed both lint checks. The same testbench caught the functional bug in simulation:
+
+```text
+ERR: stress empty mismatch
+```
+
+All eight reference tasks passed lint, simulation, and synthesis in the release check. These are reference-design checks, not model scores.
+
 ## Evaluate a local model (optional)
 
 With Ollama running and an installed coding model, replace MODEL with its name:
