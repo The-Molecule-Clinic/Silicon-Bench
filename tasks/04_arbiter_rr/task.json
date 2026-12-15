@@ -1,0 +1,10 @@
+{
+  "id": "04_arbiter_rr",
+  "module": "arbiter_rr",
+  "name": "Round-robin arbiter with registered one-hot grant",
+  "level": 2,
+  "difficulty": "medium",
+  "tags": ["arbiter", "fsb", "fairness"],
+  "est_complexity": 3,
+  "description": "Parameterized round-robin arbiter (N requesters). Registered one-hot grant with rotating priority pointer; checked against an independent golden model plus hard-coded directed sequences."
+}

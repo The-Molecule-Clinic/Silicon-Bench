@@ -1,0 +1,10 @@
+{
+  "id": "03_spi_master",
+  "module": "spi_master",
+  "name": "SPI master mode 0 with cycle-exact SCLK generation",
+  "level": 1,
+  "difficulty": "easy",
+  "tags": ["spi", "protocol", "timing"],
+  "est_complexity": 2,
+  "description": "SPI master (CPOL=0, CPHA=0, MSB-first) with a programmable clk divider. The TB uses a MOSI->MISO loopback and checks bit timing cycle-exactly."
+}

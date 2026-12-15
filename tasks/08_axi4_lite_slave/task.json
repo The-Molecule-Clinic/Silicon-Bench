@@ -1,0 +1,10 @@
+{
+  "id": "08_axi4_lite_slave",
+  "module": "axi4_lite_slave",
+  "name": "AXI4-Lite slave with byte strobes and error responses",
+  "level": 3,
+  "difficulty": "hard",
+  "tags": ["axi", "bus-protocol", "fsb", "handshake"],
+  "est_complexity": 5,
+  "description": "Minimal AXI4-Lite slave: 4 mapped 32-bit registers at 0x00..0x0C, full/half/zero byte strobes on writes, OKAY/SLVERR responses for unmapped or unaligned accesses, independent read/write FSMs. TB drives deterministic directed transactions (incl. split AW/W ordering) against an embedded shadow model; fully self-checking."
+}

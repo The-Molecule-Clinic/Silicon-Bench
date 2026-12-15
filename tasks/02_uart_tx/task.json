@@ -1,0 +1,10 @@
+{
+  "id": "02_uart_tx",
+  "module": "uart_tx",
+  "name": "UART transmitter 8N1 with programmable baud divider",
+  "level": 1,
+  "difficulty": "easy",
+  "tags": ["uart", "protocol", "timing"],
+  "est_complexity": 2,
+  "description": "UART TX block emitting 8N1 frames (start + 8 data LSB-first + stop) with a runtime bit-period divider. Cycle-exact frame timing is part of the contract."
+}

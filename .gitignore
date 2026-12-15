@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# Benchmark artifacts: keep the folder clean for release; real results live in
+# README.md and are reproducible via `silicon-bench run --tasks all`
+results/*
+!results/.gitkeep

@@ -1,0 +1,10 @@
+{
+  "id": "01_sync_fifo",
+  "module": "sync_fifo",
+  "name": "Synchronous FIFO with full/empty flags",
+  "level": 1,
+  "difficulty": "easy",
+  "tags": ["fifo", "storage", "handshake"],
+  "est_complexity": 2,
+  "description": "Classic synchronous FIFO (single clock domain) with programmable width/depth, full/empty flags and an occupancy counter. Supports simultaneous read and write."
+}
