@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use Silicon-Bench, please cite this archived release."
+type: software
+title: "Silicon-Bench: Local Verilog Benchmark for Language Models"
+authors:
+  - family-names: Soboliev
+    given-names: Valerii
+    orcid: "https://orcid.org/0009-0005-1186-2137"
+version: "0.1.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25409904"
+repository-code: "https://github.com/The-Molecule-Clinic/Silicon-Bench"
+keywords:
+  - Verilog
+  - RTL verification
+  - EDA
+  - language models
+  - reproducible benchmarks
+abstract: >
+  Silicon-Bench is a local benchmark for evaluating language-model-generated
+  Verilog. Version 0.1.0 contains eight reference tasks and self-checking
+  testbenches for linting, functional simulation, and generic synthesis.
+  Local model runs and bounded repair are optional. The release publishes no
+  model scores or physical-design metrics.
