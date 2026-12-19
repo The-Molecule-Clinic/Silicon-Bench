@@ -6,6 +6,10 @@
 
 A compact, local-first benchmark for generating and checking Verilog with language models. Start with one FIFO: the reference check needs no model or cloud account.
 
+![12-second FIFO demo: the reference passes; inverting empty still passes lint but fails simulation.](docs/fifo-demo.gif)
+
+*Replay of actual v0.1.0 verification logs. No model or cloud account required.*
+
 ## Quick start
 
 With Python 3.10+, Verilator, Icarus Verilog (including vvp), and Yosys on PATH, run from the checkout root:
