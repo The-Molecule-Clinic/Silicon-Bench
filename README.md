@@ -1,5 +1,9 @@
 # Silicon-Bench
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25409904.svg)](https://doi.org/10.5281/zenodo.25409904)
+
+**Research use:** Cite the exact [v0.1.0 archive](https://doi.org/10.5281/zenodo.25409904) via [`CITATION.cff`](CITATION.cff).
+
 A compact, local-first benchmark for generating and checking Verilog with language models. Start with one FIFO: the reference check needs no model or cloud account.
 
 ## Quick start
